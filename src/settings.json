@@ -1,0 +1,54 @@
+{
+    "images": {
+        "icon": "images/bpicon.png",
+        "colorpicker": "images/colorpicker.png",
+        "settings_icon": "images/settings_icon.png",
+        "word_search": {
+            "one_grid": "images/word_search/grids/one_grid.png",
+            "one_grid_hints": "images/word_search/grids/one_grid_hints.png",
+            "two_grid_square": "images/word_search/grids/two_grid_square.png",
+            "two_grid_rectangle": "images/word_search/grids/two_grid_rectangle.png",
+            "one_grid_square": "images/word_search/grids/one_grid_square.png",
+            "one_grid_rectangle": "images/word_search/grids/one_grid_rectangle.png"
+        }
+    },
+    "window": {
+        "width": "782",
+        "height": "700",
+        "background": "#000000"
+    },
+    "mainwindow": {
+        "Title": "MultiTool - All rights reserved",
+        "Credits": "Creator https://github.com/SunajCS",
+        "Description": "The Ultimate Multitool: \n• Compact\n• Versatile\n• Efficient",
+        "width": "350",
+        "height": "400"
+    },
+    "buttons": {
+        "button_color": "RoyalBlue1",
+        "mouseover_colors": "RoyalBlue4",
+        "danger_button_color": "firebrick1",
+        "danger_mouseover_colors": "firebrick4"
+    },
+    "colors": {
+        "all": "#000000",
+        "solution": "#00994C"
+    },
+    "mainTheme": "DarkBlue",
+    "comment": "DarkAmber",
+    "font": "Ubuntu 15",
+    "font_family": "Ubuntu",
+    "font_normal": "Ubuntu 12",
+    "font_small": "Ubuntu 10 italic bold",
+    "font_extra_small": "Ubuntu 8 bold",
+    "font_log": "Ubuntu 10",
+    "text_color": "white",
+    "drag_window_anywhere": "true",
+    "window_resizable": "false",
+    "description_about_tool": {
+        "word search": "creates ppt file with customized word search puzzles",
+        "missing vowel": "creates ppt file with words that have missing vowels",
+        "zcramble": "creates ppt file with words scrambled",
+        "crossword": "creates ppt file with customized crosswords"
+    }
+}
